@@ -5,7 +5,7 @@
 
 define e = Character("Eileen")
 define j = Character("Jaka")
-
+define d = Character("Dinda")
 # The game starts here.
 
 label start:
