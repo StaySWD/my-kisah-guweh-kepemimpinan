@@ -4,7 +4,7 @@
 # name of the character.
 
 define e = Character("Eileen")
-
+define j = Character("Jaka")
 
 # The game starts here.
 
